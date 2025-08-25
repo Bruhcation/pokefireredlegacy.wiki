@@ -1,0 +1,13 @@
+Welcome to the pokefireredlegacy wiki!
+
+Pls read the Readme description for more info
+
+Documentation:
+https://docs.google.com/spreadsheets/d/1_Mfvqn7awV_FzNYLhpQIl1AKRlfHUGq4F_q_IeZ7K2c/edit?pli=1&gid=1031012391#gid=1031012391
+
+Fanmade Tutorials:
+https://www.youtube.com/playlist?list=PLaXfMWm8D14lc8qGFEe9OCIpMUyKkWoqw
+
+Legacy Discord where I have a thread:
+https://discord.com/invite/Wupx8tHRVS
+
