@@ -16,3 +16,5 @@ Bug Report and suggestion form
 https://docs.google.com/forms/d/e/1FAIpQLSftd59jgOLFhinVvUtk21HF1V60qqbyjseby5WtTARGM1U4jA/viewform?usp=sharing&ouid=110493140650004787266
 
 Hard Mode Commits:
+https://github.com/Bruhcation/pokefireredlegacy/commit/c9b8573d33c7d1b15126b25196e970851d432d15 
+https://github.com/Bruhcation/pokefireredlegacy/commit/7a91fce8314d927bf037e4d78d4f26a3700079ec
